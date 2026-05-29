@@ -96,6 +96,12 @@
               <dt>Indirizzo</dt>
               <dd>Via per Sacile 90, Gaiarine TV</dd>
             </div>
+            <div>
+              <dt>PEC</dt>
+              <dd>
+                <a href="mailto:lavaseccosilvana@pec.it">lavaseccosilvana@pec.it</a>
+              </dd>
+            </div>
           </dl>
         </div>
         <figure class="hero-media">
@@ -178,6 +184,9 @@
             <p>Lavasecco Silvana di Santarossa Silvana</p>
             <p>Via per Sacile 90<br />31018 Gaiarine TV</p>
             <p><a href="tel:+390434768272">0434 768272</a></p>
+            <p>
+              <a href="mailto:lavaseccosilvana@pec.it">lavaseccosilvana@pec.it</a>
+            </p>
             <a
               class="button button-secondary"
               href="https://www.google.com/maps/search/?api=1&query=Via%20per%20Sacile%2090%2C%2031018%20Gaiarine%20TV"
@@ -202,14 +211,70 @@
           </article>
         </div>
       </section>
+
+      <section class="section contact" id="domanda" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <p class="eyebrow">Invia domanda</p>
+          <h2 id="contact-title">Scrivi per informazioni</h2>
+          <p class="section-copy">
+            Usa il modulo per richiedere informazioni su tempi, disponibilita
+            o trattamento dei capi. La richiesta viene inviata tramite endpoint
+            HTTPS a indirizzo email.
+          </p>
+        </div>
+        <form
+          class="contact-form"
+          action="https://formsubmit.co/lavaseccosilvana@pec.it"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="Domanda dal sito Lavasecco Silvana" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <div class="form-row">
+            <label for="name">Nome e cognome</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Domanda</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <label class="privacy-consent" for="privacy-consent">
+            <input id="privacy-consent" name="privacy_consent" type="checkbox" required />
+            <span>
+              Dichiaro di aver letto l'<a href="privacy.html">Informativa Privacy</a>
+              e acconsento al trattamento dei miei dati personali per rispondere
+              alla mia richiesta.
+            </span>
+          </label>
+          <p class="privacy-owner">
+            Titolare del trattamento: Santarossa Silvana.
+          </p>
+          <button class="button" type="submit">Invia domanda</button>
+        </form>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <p>Lavasecco Silvana di Santarossa Silvana</p>
-      <p>
-        Via per Sacile 90, 31018 Gaiarine TV -
-        <a href="tel:+390434768272">0434 768272</a>
-      </p>
+      <div class="footer-inner">
+        <div class="footer-legal">
+          <p><strong>Lavasecco Silvana di Santarossa Silvana</strong></p>
+          <p>Via per Sacile 90, 31018 Gaiarine TV</p>
+          <p>
+            Tel. <a href="tel:+390434768272">0434 768272</a> -
+            PEC <a href="mailto:lavaseccosilvana@pec.it">lavaseccosilvana@pec.it</a>
+          </p>
+          <p>Partita IVA: 03494640265</p>
+          <p>Codice Fiscale: SNTSVN65T27H657T</p>
+          <p>REA: TV - 276011</p>
+        </div>
+        <p class="portfolio-disclaimer">
+          Nota: Questo sito web è una proposta di restyling a scopo puramente dimostrativo e commerciale, realizzata da Codex. Non costituisce il sito ufficiale dell'attività fino ad eventuale approvazione e acquisto.
+        </p>
+      </div>
     </footer>
 
     <script src="script.js"></script>
